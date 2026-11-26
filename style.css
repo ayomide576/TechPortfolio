@@ -1,0 +1,121 @@
+body {
+    background-color: lightblue;
+    color: black;
+    font-family: Arial, sans-serif;
+
+    margin: 0;
+    padding: 25px;
+    line-height: 1.6;
+}
+
+h1  {
+    color: darkblue;
+    border-bottom: 3px solid darkblue;
+    padding-bottom: 10px;
+}
+
+h2 {
+    color: blue;
+    margin-top: 30px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+nav {
+    background-color: darkblue;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav h2 {
+    color: white;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    font-weight: bold;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav ul li a:hover {
+    color: yellow;
+}
+#home {
+    background-color: white;
+    text-align: center;
+    padding: 60px 20px;
+    margin: 30px auto;
+    max-width: 900px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+#home h1 {
+    font-size: 40px;
+    color: darkblue;
+}
+#home p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+#home h2 {
+    font-size: 24px;
+    color: blue;
+}
+#home a {
+    display: inline-block;
+    background-color: darkblue;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+#home a:hover {
+    background-color: blue;
+}
+
+#about {
+    background-color: white;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 900px;
+    border-radius: 10px;
+}
+
+#projects {
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 900px;
+}
+
+.project-card {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.project-card h3{
+    color: darkblue;
+}
+
+#contact {
+    background-color: white;
+    padding: 30px;
+    margin: 30px auto;
+    max-width: 900px;
+    text-align: center;
+    border-radius: 10px;
+}
+footer {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
